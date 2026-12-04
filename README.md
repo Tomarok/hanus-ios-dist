@@ -1,2 +1,5 @@
 # hanus-ios-dist
-Hanus iOS builds (IPA + SideStore source). No source code here.
+
+Builds of the Hanus iOS app for SideStore. No source code here.
+
+SideStore source: `https://raw.githubusercontent.com/Tomarok/hanus-ios-dist/main/source.json`
