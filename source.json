@@ -10,11 +10,11 @@
       "iconURL": "https://raw.githubusercontent.com/Tomarok/hanus-ios-dist/main/icon.png",
       "versions": [
         {
-          "version": "1.6.0",
-          "buildVersion": "19",
-          "date": "2026-12-10T17:33:21.116724+00:00",
-          "size": 4563852,
-          "downloadURL": "https://raw.githubusercontent.com/Tomarok/hanus-ios-dist/ipa/Hanus-1.6.0-19.ipa",
+          "version": "1.6.1",
+          "buildVersion": "20",
+          "date": "2026-12-10T18:10:54.793012+00:00",
+          "size": 4515415,
+          "downloadURL": "https://raw.githubusercontent.com/Tomarok/hanus-ios-dist/ipa/Hanus-1.6.1-20.ipa",
           "minOSVersion": "17.0"
         }
       ]
